@@ -38,7 +38,7 @@ If you are looking for a Rust-based alternative, check out [arf](https://github.
 - **R (>= 4.2.0)**: Download from <https://cran.r-project.org> (built with shared library `libR.so` / `libR.dylib` / `R.dll`).
 - **Python (>= 3.10)**: Download from <https://www.python.org/downloads/>.
 
-Installing `radian` via [`pipx`](https://pipx.pypa.io/stable/installation/) or [`uv`](https://docs.astral.sh/uv/) is recommended:
+Installing `radian` via [`pipx`](https://pipx.pypa.io/stable/how-to/install-pipx.html) or [`uv`](https://docs.astral.sh/uv/) is recommended:
 
 ```sh
 # install released version via pipx (or `uv tool install radian`)
